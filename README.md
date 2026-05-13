@@ -5,6 +5,6 @@ step 2:
     source .env/bin/activate # with linux
     .env\Scripts\activate # with window
 step 3: pip install -r requirements.txt
-step 4: python heart.py
+step 4: python noel.py
     - q is to quite (stop program)
 ```
